@@ -1,7 +1,5 @@
 # Review on the assignment:
 
-## ## Design: 
-
 Although there has been good effort on CQRS Design (partial implementation), I think overall design can be improved. Please find my view on this below
 
 1. using testable UoW (unit of work) design using interface segregation. - I have included this design please note I have not adapted MSDN design. 
